@@ -10,7 +10,7 @@ $ npm install
 $ npm start
 ```
 
-You should arrive on the landing page.
+Then, on your local web browser, visit `localhost:3000` and you should arrive on the landing page.
 
 ![Landing Page](https://github.com/cs130-w21/10/blob/master/wiki-images/ch-landing-page.png)
 
