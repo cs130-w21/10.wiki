@@ -4,7 +4,11 @@
 
 Clone the repository.
 
-Within the repository, run npm install, followed by npm start.
+Within the repository, run
+```
+$ npm install
+$ npm start
+```
 
 You should arrive on the landing page.
 
